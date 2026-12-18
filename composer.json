@@ -1,0 +1,60 @@
+{
+  "name": "granam/mautic-serbian-vocative-bundle",
+  "license": "(MIT and CC-BY-4.0)",
+  "type": "mautic-plugin",
+  "description": "Mautic 5, 6 and 7 plugin converting a first name to its Serbian vocative, e.g. in an email salutation",
+  "keywords": [
+    "mautic",
+    "plugin",
+    "vocative",
+    "salutation",
+    "serbian",
+    "vokativ"
+  ],
+  "extra": {
+    "install-directory-name": "GranamSerbianVocativeBundle"
+  },
+  "autoload": {
+    "psr-4": {
+      "MauticPlugin\\GranamSerbianVocativeBundle\\": ""
+    }
+  },
+  "require": {
+    "php": ">=8.2",
+    "ext-mbstring": "*",
+    "mautic/core-lib": "^5.2 || ^6.0 || ^7.0"
+  },
+  "conflict": {
+    "granam/mautic-czech-vocative-bundle": "<5.1",
+    "granam/mautic-vocative-bundle": "*"
+  },
+  "require-dev": {
+    "granam/serbian-vocative": "1.0.0",
+    "mockery/mockery": "^1.6",
+    "phpunit/phpunit": "^9.6"
+  },
+  "repositories": [
+    {
+      "type": "git",
+      "url": "https://github.com/mautic/FOSOAuthServerBundle.git"
+    },
+    {
+      "type": "git",
+      "url": "https://github.com/mautic/SpBundle.git"
+    },
+    {
+      "type": "git",
+      "url": "https://github.com/mautic/SymfonyBridgeBundle.git"
+    }
+  ],
+  "minimum-stability": "dev",
+  "prefer-stable": true,
+  "config": {
+    "allow-plugins": false,
+    "policy": {
+      "advisories": {
+        "block": false
+      }
+    }
+  }
+}

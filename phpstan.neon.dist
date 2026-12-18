@@ -1,0 +1,17 @@
+parameters:
+    level: 8
+    treatPhpDocTypesAsCertain: false
+    phpVersion:
+        min: 80200
+        max: 80500
+    paths:
+        - Config
+        - Core
+        - DependencyInjection
+        - GranamSerbianVocativeBundle.php
+        - SerbianLanguage.php
+    ignoreErrors:
+        - # generic only in newer Symfony
+            identifier: missingType.generics
+            path: Core/Language/LanguageResolver.php
+            reportUnmatched: false
