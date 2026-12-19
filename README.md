@@ -24,6 +24,8 @@ so do some short ones, `[Mira|vocative]` = `Miro`. About 2,000 given names take 
 well, `[ПЕТАР|vocative]` = `ПЕТРЕ`
 - a name written without diacritics gets the vocative without them, `[Dusan|vocative]` = `Dusane`
 - initials and abbreviations stay, `[Petar M. Petrović|vocative]` = `Petre M. Petroviću`
+- a note in brackets is left out, `[Petar (VIP)|vocative]` = `Petre`, and so is one in square brackets
+- formatting stays, `[<b>Petar</b>|vocative]` = `<b>Petre</b>`, but an alias replaces the name with its formatting
 - you can use it even in the subject of your email
 - it works also if Mautic sends emails in batches, as it does with Amazon SES, SparkPost or Mailjet
 - the gender comes from a word such as *gospodin* or *gospođa*, else from the list of names, else from the ending of the
